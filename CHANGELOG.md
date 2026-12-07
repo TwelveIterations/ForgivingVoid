@@ -1,1 +1,1 @@
-- Fixed crash on NeoForge due to missing shogi-api jarjar
+- Updated to Minecraft 26.4
